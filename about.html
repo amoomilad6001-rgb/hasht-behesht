@@ -1,0 +1,104 @@
+<!-- about.html -->
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About | Hasht Behesht</title>
+  <meta name="description" content="About Hasht Behesht, creative branding and advertising agency." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Hasht Behesht Home">
+        <img src="assets/logo.jpg" alt="Hasht Behesht logo" class="brand-logo" />
+        <span class="brand-text">HASHT BEHESHT</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="mode-btn" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="fa">FA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="dir-btn" id="dirToggle" aria-label="Toggle RTL/LTR">RTL</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a class="btn primary desktop-cta" href="contact.html">شروع پروژه</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <div class="mobile-menu">
+      <div class="mobile-menu-top">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.jpg" alt="Hasht Behesht logo" class="brand-logo" />
+          <span class="brand-text">HASHT BEHESHT</span>
+        </a>
+        <button class="close-btn" id="closeBtn" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-actions">
+        <div class="mobile-tools">
+          <button class="mode-btn" id="themeToggleMobile">◐</button>
+          <div class="lang-switch">
+            <button class="lang-btn active" data-lang="fa">FA</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button class="dir-btn" id="dirToggleMobile">RTL</button>
+        </div>
+        <a class="btn primary" href="contact.html">شروع پروژه</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="page">
+    <section class="page-hero section">
+      <div class="container page-hero-grid">
+        <div>
+          <span class="tag">About</span>
+          <h1>درباره هشت بهشت</h1>
+          <p>هشت بهشت جایی است که استراتژی، هویت بصری و تبلیغات در یک مسیر واحد قرار می‌گیرند. ما کمک می‌کنیم برندها واضح‌تر، جسورتر و ماندگارتر دیده شوند.</p>
+        </div>
+        <div class="card page-hero-card">
+          <h2>چرا هشت بهشت؟</h2>
+          <p>چون ما فقط طرح نمی‌زنیم؛ مسیر می‌سازیم. از تعریف لحن برند تا طراحی سیستم بصری و اجرای کمپین، همه‌چیز را در یک زبان واحد نگه می‌داریم.</p>
+          <p>We connect strategy, design, and execution into one coherent brand system.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container three-col">
+        <article class="card info-card"><h3>ماموریت</h3><p>ساختن برندهایی که دیده شوند، فهمیده شوند و در ذهن بمانند.</p></article>
+        <article class="card info-card"><h3>چشم‌انداز</h3><p>تبدیل شدن به یکی از متمایزترین آژانس‌های خلاق در منطقه.</p></article>
+        <article class="card info-card"><h3>ارزش‌ها</h3><p>وضوح، جسارت، انسجام و اثرگذاری.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>HASHT BEHESHT © 2026</div>
+      <div>Creative Branding & Advertising Agency</div>
+      <div>FA / EN</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

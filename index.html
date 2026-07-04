@@ -1,0 +1,122 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hasht Behesht | Creative Branding & Advertising Agency</title>
+  <meta name="description" content="Hasht Behesht — Creative Branding & Advertising Agency" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Hasht Behesht Home">
+        <img src="assets/logo.jpg" alt="Hasht Behesht logo" class="brand-logo" />
+        <span class="brand-text">HASHT BEHESHT</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="mode-btn" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="fa">FA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="dir-btn" id="dirToggle" aria-label="Toggle RTL/LTR">RTL</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a class="btn primary desktop-cta" href="contact.html">شروع پروژه</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+    <div class="mobile-menu">
+      <div class="mobile-menu-top">
+        <a class="brand" href="index.html">
+          <img src="assets/logo.jpg" alt="Hasht Behesht logo" class="brand-logo" />
+          <span class="brand-text">HASHT BEHESHT</span>
+        </a>
+        <button class="close-btn" id="closeBtn" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mobile-nav">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mobile-actions">
+        <div class="mobile-tools">
+          <button class="mode-btn" id="themeToggleMobile">◐</button>
+          <div class="lang-switch">
+            <button class="lang-btn active" data-lang="fa">FA</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button class="dir-btn" id="dirToggleMobile">RTL</button>
+        </div>
+        <a class="btn primary" href="contact.html">شروع پروژه</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-wrap">
+        <div class="hero-copy">
+          <span class="tag">آژانس خلاق برندینگ و تبلیغات</span>
+          <h1>هشت بهشت<br>Bringing brands to life.</h1>
+          <p>ما برندها را فقط دیده نمی‌کنیم؛ آن‌ها را ماندگار می‌سازیم. از استراتژی و هویت بصری تا کمپین‌های تبلیغاتی و تجربه‌های دیجیتال، خروجی ما جسور، دقیق و نتیجه‌محور است.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="contact.html">مشاوره پروژه</a>
+            <a class="btn secondary" href="work.html">دیدن نمونه‌کارها</a>
+          </div>
+        </div>
+        <div class="card hero-media">
+          <video class="hero-video" autoplay muted loop playsinline poster="assets/logo.jpg">
+            <source src="assets/logo-motion.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-media-fallback">
+            <img src="assets/logo.jpg" alt="Hasht Behesht logo" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <div>
+          <span class="tag">Selected Work</span>
+          <h2>پروژه‌هایی که برای خودشان حرف می‌زنند</h2>
+        </div>
+        <p>مینی‌اسلایدر زیر touch-friendly است و با swipe روی موبایل هم به‌راحتی استفاده می‌شود.</p>
+      </div>
+      <div class="work-slider-shell">
+        <button class="slider-btn prev" id="prevWork" aria-label="Previous work">‹</button>
+        <div class="work-slider" id="workSlider">
+          <article class="card work-item"><div class="work-thumb thumb-1"></div><div class="work-body"><h3>Campaign Identity</h3><p>Branding, motion, launch assets</p><a href="work.html">View case study</a></div></article>
+          <article class="card work-item"><div class="work-thumb thumb-2"></div><div class="work-body"><h3>Digital Experience</h3><p>Web design, UI system, prototype</p><a href="work.html">View case study</a></div></article>
+          <article class="card work-item"><div class="work-thumb thumb-3"></div><div class="work-body"><h3>Product Storytelling</h3><p>Visual direction, content, rollout</p><a href="work.html">View case study</a></div></article>
+        </div>
+        <button class="slider-btn next" id="nextWork" aria-label="Next work">›</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>HASHT BEHESHT © 2026</div>
+      <div>Creative Branding & Advertising Agency</div>
+      <div>FA / EN</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
